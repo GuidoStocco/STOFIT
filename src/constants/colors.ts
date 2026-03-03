@@ -1,12 +1,9 @@
 export const COLORS = {
-    primary: '#000000',
-    secondary: '#000000',
-    tertiary: '#000000',
-    quaternary: '#000000',
-    quinary: '#000000',
-    senary: '#000000',
-    septenary: '#000000',
-    octonary: '#000000',
-    nonary: '#000000',
-    denary: '#000000',
+    primary: '#CCFF00',
+    background:'#000000',
+    titleText: '#ffffff',
+    blackText: '#000000',
+    card: '#121212',
+    input:'#1A1A1A',
+    text:'#A3A3A3'
 }
