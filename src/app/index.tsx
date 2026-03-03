@@ -1,20 +1,11 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { Redirect } from "expo-router";
 
-export default function App() {
+export default function Index() {
+  const isAuthenticated = false;
+
   return (
-    <View style={styles.container}>
-      <Text>teste</Text>
-      <StatusBar style="auto" />
-    </View>
+    <Redirect
+      href={isAuthenticated ? "/(auth)/signin" : "/(public)"}
+    />
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});

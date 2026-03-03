@@ -1,7 +1,7 @@
 {
   "name": "stofit",
   "version": "1.0.0",
-  "main": "index.ts",
+  "main": "expo-router/entry",
   "scripts": {
     "start": "expo start",
     "android": "expo start android",
@@ -28,4 +28,5 @@
     "@types/react": "~19.2.10",
     "typescript": "~5.9.2"
   }
+  
 }
