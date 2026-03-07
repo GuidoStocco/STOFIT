@@ -1,7 +1,7 @@
 import { View, StyleSheet, ImageBackground, Text, TouchableOpacity } from 'react-native'
 import { COLORS } from './../../constants/colors'
 import { Ionicons } from '@expo/vector-icons';
-
+import { typography } from '../../../theme/typography';
 
 
 export default function Public() {
@@ -25,26 +25,37 @@ export default function Public() {
 
             <View style={styles.overlayList}/>
 
-            <View style={{backgroundColor:'green'}}>
-              <Text style={styles.title}>SEU</Text>
-              <Text style={styles.title}>LIMITE</Text>
-              <Text>É APENAS</Text>
-              <Text>VOCÊ</Text>
+            <View style={{flexDirection:'row'}}>
+                <Text style={[styles.title, typography.title]}>SEU</Text>
+                <Text style={[styles.title, typography.title]}>LIMITE</Text>
+            </View>
+            <View style={{flexDirection:'column', marginBottom: 30}}>
+                <Text style={[typography.subtitle, {color: COLORS.text, marginTop: -20}]}>É APENAS</Text>
+                <Text style={[typography.title, {color: COLORS.primary, marginTop: -20}]}>VOCÊ</Text>
             </View>
             
-            <View style={{backgroundColor:'white', width: '80%'}}>
-              <Text>Ultrapasse os limites. Treinos mais inteligentes, evolução real e resultados que você pode ver todos os dias.</Text>
+            
+            <View style={{width: '80%', marginBottom: 30,}}>
+              <Text style={[typography.body, {color: '#fff'}]}>Ultrapasse os limites. Treinos mais inteligentes, evolução real e resultados que você pode ver todos os dias.</Text>
             </View>
+    
+            <View style={{flex: 1, justifyContent:'space-around'}}>
+              <View>
+                
+              </View>
+              <View>
+                <TouchableOpacity style={styles.btn}>
+                  <Text style={[styles.btnText, typography.body]}>COMECE AGORA</Text>
+                  <Ionicons name='arrow-forward-outline' size={20} color={COLORS.card}/>
+                </TouchableOpacity>
 
-            <TouchableOpacity style={{backgroundColor: 'red'}}>
-              <Text>BUTTON</Text>
-            </TouchableOpacity>
-
-            <View style={{backgroundColor:'gray'}}>
-              <Text>alredy have an account?</Text>
-              <TouchableOpacity>
-                <Text>log in</Text>
-              </TouchableOpacity>
+                <View style={{backgroundColor:'gray'}}>
+                  <Text>alredy have an account?</Text>
+                  <TouchableOpacity>
+                    <Text>log in</Text>
+                  </TouchableOpacity>
+                </View>
+              </View>
             </View>
         </View>
       </ImageBackground>
@@ -103,7 +114,19 @@ const styles = StyleSheet.create({
     borderRadius: 2
   },
   title:{
-    fontSize: 50,
     color: COLORS.titleText,
-  }
+    paddingRight: 10
+  },
+  btn:{
+    backgroundColor: COLORS.primary,
+    padding: 15,
+    flex: 1,
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    borderRadius: 8
+  },
+  btnText:{
+    color: COLORS.blackText,
+    fontWeight: 'bold'
+  },
 })

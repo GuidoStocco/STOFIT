@@ -1,6 +1,6 @@
-import { useFonts, Inter_700Bold, Inter_400Regular } from "@expo-google-fonts/inter";
-
-const [fontsLoaded] = useFonts({
-    Inter_700Bold,
-    Inter_400Regular,
-  });
+export const fonts = {
+  body: "Montserrat_400regular",
+  bodySemiBold: "Montserrat_700bold",
+  bodyBold: "Montserrat_800ExtraBold",
+  bodyLight: "Montserrat_300Light"
+};
